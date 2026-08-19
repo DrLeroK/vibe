@@ -97,7 +97,7 @@ A modern, full-featured social media frontend built with **Next.js 14**, **TypeS
 | **date-fns** | Date formatting |
 
 ---
-## 📁 Project Structure
+#### 📁 Project Structure
 
 vibe/
 ├── public/
@@ -132,6 +132,8 @@ vibe/
 ├── tailwind.config.js        # Tailwind CSS configuration
 ├── tsconfig.json             # TypeScript configuration
 └── package.json              # Dependencies and scripts
+
+
 ---
 
 ## 🚀 Getting Started
