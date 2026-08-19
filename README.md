@@ -96,8 +96,10 @@ A modern, full-featured social media frontend built with **Next.js 14**, **TypeS
 | **Cookies Next** | Cookie management |
 | **date-fns** | Date formatting |
 
----
+
 #### 📁 Project Structure
+
+```
 
 vibe/
 ├── public/
@@ -133,8 +135,8 @@ vibe/
 ├── tsconfig.json             # TypeScript configuration
 └── package.json              # Dependencies and scripts
 
+```
 
----
 
 ## 🚀 Getting Started
 
