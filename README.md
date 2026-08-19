@@ -1,36 +1,194 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📱 Vibe - Social Media Frontend
 
-## Getting Started
+A modern, full-featured social media frontend built with Next.js 14, TypeScript, and Tailwind CSS. Features real-time chat, stories, posts, and a complete admin dashboard.
 
-First, run the development server:
 
-```bash
+## Screenshots
+
+#### Landing Page
+src="/screenshots/landing-page.png" alt="Landing Page" width="800" />
+
+#### User Dashboard Desktop
+src="/screenshots/user-dashboard-desktop.png" alt="user-dashboard-desktop" width="800" />
+
+### User Dashboard Mobile
+src="/screenshots/user-dashboard-mobile.png" alt="user-dashboard-mobile" width="800" /> 
+
+#### Admin Dashboard
+src="/screenshots/admin-dashboard.png" alt="admin-dashboard" width="800" />
+
+#### Chat Interface
+src="/screenshots/chat-interface.png" alt="chat-interface" width="800" />
+
+## ✨ Features
+
+### 🔐 Authentication
+- Secure login & registration with JWT
+- Password strength validation
+- Role-based access control (User, Moderator, Admin)
+- Protected routes with middleware
+
+### 👥 User Dashboard
+- Feed: Create, like, comment, share, and bookmark posts
+- Stories: 24-hour ephemeral stories with view tracking
+- Chat: Real-time 1-on-1 and group messaging
+- Notifications: Real-time alerts for interactions
+- Profile: Edit profile, manage followers/following
+- Explore: Search for users and discover content
+- Bookmarks: Save and organize favorite posts
+- Settings: Update password and profile settings
+
+### 🛡️ Admin Dashboard
+- Analytics: Platform statistics and metrics
+- User Management: Ban/unban users, manage roles
+- Content Moderation: Review and delete inappropriate content
+- Reports: View and resolve user reports
+- Settings: Configure platform settings
+
+### 🛡️ Moderator Dashboard
+- Reports: Review reported content
+- Pending Approvals: Approve/reject pending content
+- User Management: View and ban users
+- Content Review: Moderate platform content
+
+### 💬 Real-time Features
+- Socket.io integration for instant messaging
+- Online/offline status
+
+### 🎨 UI/UX
+- Dark/Light mode toggle
+- Fully responsive (Mobile, Tablet, Desktop)
+- Instagram-style navigation
+- Smooth animations and transitions
+- Glass-morphism effects
+
+### 🛠️ Tech Stack
+
+- Next.js 14....React framework with App Router
+- TypeScript....Type safety and developer experience
+- Tailwind CSS....Utility-first styling
+- Zustand....State management
+- TanStack Query....Server state and caching
+- React Hook Form....Form handling and validation
+- Zod....Schema validation
+- Socket.io Client....Real-time WebSocket communication
+- Lucide React....Icon library
+- Framer Motion....Animations
+- Axios	HTTP client....with interceptors
+- React Hot Toast....Toast notifications
+- Cookies Next....Cookie management
+- date-fns....Date formatting
+
+
+## 📁 Project Structure
+
+vibe/
+├── public/
+│   └── screenshots/          # Screenshots for README
+├── src/
+│   ├── app/
+│   │   ├── (auth)/           # Authentication routes
+│   │   │   ├── login/
+│   │   │   └── register/
+│   │   ├── (dashboard)/      # Protected routes
+│   │   │   ├── admin/        # Admin dashboard
+│   │   │   ├── moderator/    # Moderator dashboard
+│   │   │   └── user/         # User dashboard
+│   │   ├── api/              # API routes (backend proxy)
+│   │   └── page.tsx          # Landing page
+│   ├── components/
+│   │   ├── feed/             # Feed components
+│   │   ├── layout/           # Layout components
+│   │   ├── sections/         # Page sections
+│   │   └── ui/               # Reusable UI components
+│   ├── config/               # Configuration files
+│   ├── hooks/                # Custom React hooks
+│   ├── lib/
+│   │   ├── api/              # API client and endpoints
+│   │   ├── store/            # Zustand stores
+│   │   └── utils/            # Utility functions
+│   ├── middleware/           # Next.js middleware
+│   ├── types/                # TypeScript definitions
+│   └── styles/               # Global styles
+├── .env.local                # Environment variables
+├── next.config.js            # Next.js configuration
+├── tailwind.config.js        # Tailwind CSS configuration
+├── tsconfig.json             # TypeScript configuration
+└── package.json              # Dependencies and scripts
+
+## 🚀 Getting Started
+
+#### Prerequisites
+- Node.js 18.17 or later
+- npm/yarn/pnpm/bun
+- Backend API running (Vibe Backend) --- you will find it in "social_media_backend" repo
+
+#### Installation
+
+1. Clone the repository
+
+git clone https://github.com/yourusername/vibe-frontend.git
+cd vibe-frontend
+
+2. Install dependencies
+
+npm install
+ or
+yarn install
+ or
+pnpm install
+ 
+3. Create environment file
+
+cp .env.example .env.local
+
+4. Update environment variables
+
+NEXT_PUBLIC_API_URL=http://localhost:5000/api/v1
+NEXT_PUBLIC_SOCKET_URL=http://localhost:5000
+NEXT_PUBLIC_APP_NAME=Vibe
+
+5. Run the development server
+
 npm run dev
-# or
+ or
 yarn dev
-# or
+ or
 pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+6. Open your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+#### 📦 Available Scripts
 
-## Learn More
+Script	                Description
+- npm run dev	        Start development server with Turbopack
+- npm run build	        Build for production
+- npm start	            Start production server
+- npm run lint	        Run ESLint
+- npm run type-check	Run TypeScript type checking
 
-To learn more about Next.js, take a look at the following resources:
+#### 🌐 API Integration
+The frontend connects to a backend API running on http://localhost:5000. All API calls are handled through the apiClient with automatic token injection and error handling.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+you can find the backend for this frontend at "social_media_backend" repo
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+#### 🎨 Theming
 
-## Deploy on Vercel
+Dark Mode
+Toggle via navbar or mobile menu
+Persistent preference with localStorage
+Smooth transitions
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+#### 🤝 Contributing
+
+- Fork the repository
+- Create your feature branch (git checkout -b feature/amazing-feature)
+- Commit your changes (git commit -m 'Add some amazing feature')
+- Push to the branch (git push origin feature/amazing-feature)
+- Open a Pull Request
+
+# 📄 License
+This project is licensed under the MIT License - see the LICENSE file for details.
