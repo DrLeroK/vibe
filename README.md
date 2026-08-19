@@ -1,24 +1,37 @@
 # 📱 Vibe - Social Media Frontend
 
-A modern, full-featured social media frontend built with Next.js 14, TypeScript, and Tailwind CSS. Features real-time chat, stories, posts, and a complete admin dashboard.
+<div align="center">
 
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat&logo=next.js)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat&logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.0-38B2AC?style=flat&logo=tailwind-css)](https://tailwindcss.com/)
+[![Socket.io](https://img.shields.io/badge/Socket.io-4.0-010101?style=flat&logo=socket.io)](https://socket.io/)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-## Screenshots
+</div>
 
-#### Landing Page
-src="/screenshots/landing-page.png" alt="Landing Page" width="800" />
+A modern, full-featured social media frontend built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**. Features real-time chat, stories, posts, and a complete admin dashboard.
 
-#### User Dashboard Desktop
-src="/screenshots/user-dashboard-desktop.png" alt="user-dashboard-desktop" width="800" />
+---
 
-### User Dashboard Mobile
-src="/screenshots/user-dashboard-mobile.png" alt="user-dashboard-mobile" width="800" /> 
+## 📸 Screenshots
 
-#### Admin Dashboard
-src="/screenshots/admin-dashboard.png" alt="admin-dashboard" width="800" />
+### 🖥️ Landing Page
+![Landing Page](/screenshots/landing-page.png)
 
-#### Chat Interface
-src="/screenshots/chat-interface.png" alt="chat-interface" width="800" />
+### 🖥️ User Dashboard (Desktop)
+![User Dashboard Desktop](/screenshots/user-dashboard-desktop.png)
+
+### 📱 User Dashboard (Mobile)
+![User Dashboard Mobile](/screenshots/user-dashboard-mobile.png)
+
+### 🖥️ Admin Dashboard
+![Admin Dashboard](/screenshots/admin-dashboard.png)
+
+### 💬 Chat Interface
+![Chat Interface](/screenshots/chat-interface.png)
+
+---
 
 ## ✨ Features
 
@@ -29,27 +42,27 @@ src="/screenshots/chat-interface.png" alt="chat-interface" width="800" />
 - Protected routes with middleware
 
 ### 👥 User Dashboard
-- Feed: Create, like, comment, share, and bookmark posts
-- Stories: 24-hour ephemeral stories with view tracking
-- Chat: Real-time 1-on-1 and group messaging
-- Notifications: Real-time alerts for interactions
-- Profile: Edit profile, manage followers/following
-- Explore: Search for users and discover content
-- Bookmarks: Save and organize favorite posts
-- Settings: Update password and profile settings
+- **Feed**: Create, like, comment, share, and bookmark posts
+- **Stories**: 24-hour ephemeral stories with view tracking
+- **Chat**: Real-time 1-on-1 and group messaging
+- **Notifications**: Real-time alerts for interactions
+- **Profile**: Edit profile, manage followers/following
+- **Explore**: Search for users and discover content
+- **Bookmarks**: Save and organize favorite posts
+- **Settings**: Update password and profile settings
 
 ### 🛡️ Admin Dashboard
-- Analytics: Platform statistics and metrics
-- User Management: Ban/unban users, manage roles
-- Content Moderation: Review and delete inappropriate content
-- Reports: View and resolve user reports
-- Settings: Configure platform settings
+- **Analytics**: Platform statistics and metrics
+- **User Management**: Ban/unban users, manage roles
+- **Content Moderation**: Review and delete inappropriate content
+- **Reports**: View and resolve user reports
+- **Settings**: Configure platform settings
 
 ### 🛡️ Moderator Dashboard
-- Reports: Review reported content
-- Pending Approvals: Approve/reject pending content
-- User Management: View and ban users
-- Content Review: Moderate platform content
+- **Reports**: Review reported content
+- **Pending Approvals**: Approve/reject pending content
+- **User Management**: View and ban users
+- **Content Review**: Moderate platform content
 
 ### 💬 Real-time Features
 - Socket.io integration for instant messaging
@@ -62,26 +75,30 @@ src="/screenshots/chat-interface.png" alt="chat-interface" width="800" />
 - Smooth animations and transitions
 - Glass-morphism effects
 
-### 🛠️ Tech Stack
+---
 
-- Next.js 14....React framework with App Router
-- TypeScript....Type safety and developer experience
-- Tailwind CSS....Utility-first styling
-- Zustand....State management
-- TanStack Query....Server state and caching
-- React Hook Form....Form handling and validation
-- Zod....Schema validation
-- Socket.io Client....Real-time WebSocket communication
-- Lucide React....Icon library
-- Framer Motion....Animations
-- Axios	HTTP client....with interceptors
-- React Hot Toast....Toast notifications
-- Cookies Next....Cookie management
-- date-fns....Date formatting
+## 🛠️ Tech Stack
 
+| Technology | Purpose |
+|------------|---------|
+| **Next.js 14** | React framework with App Router |
+| **TypeScript** | Type safety and developer experience |
+| **Tailwind CSS** | Utility-first styling |
+| **Zustand** | State management |
+| **TanStack Query** | Server state and caching |
+| **React Hook Form** | Form handling and validation |
+| **Zod** | Schema validation |
+| **Socket.io Client** | Real-time WebSocket communication |
+| **Lucide React** | Icon library |
+| **Framer Motion** | Animations |
+| **Axios** | HTTP client with interceptors |
+| **React Hot Toast** | Toast notifications |
+| **Cookies Next** | Cookie management |
+| **date-fns** | Date formatting |
+
+---
 
 ## 📁 Project Structure
-
 
 vibe/
 ├── public/
@@ -117,20 +134,23 @@ vibe/
 ├── tsconfig.json             # TypeScript configuration
 └── package.json              # Dependencies and scripts
 
+
+---
+
 ## 🚀 Getting Started
 
-#### Prerequisites
+### 📋 Prerequisites
+
 - Node.js 18.17 or later
-- npm/yarn/pnpm/bun
-- Backend API running (Vibe Backend) --- you will find it in "social_media_backend" repo
-- Backend repo https://github.com/DrLeroK/social_media_backend.git
+- npm / yarn / pnpm / bun
+- Backend API running ([Vibe Backend](https://github.com/DrLeroK/social_media_backend.git))
 
-#### Installation
+### 📦 Installation
 
-1. Clone the repository
-
-git clone https://github.com/DrLeroK/vibe.git
-cd vibe-frontend
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/DrLeroK/vibe.git
+   cd vibe
 
 2. Install dependencies
 
@@ -172,9 +192,10 @@ Script	                Description
 - npm run type-check	Run TypeScript type checking
 
 #### 🌐 API Integration
+
 The frontend connects to a backend API running on http://localhost:5000. All API calls are handled through the apiClient with automatic token injection and error handling.
 
-you can find the backend for this frontend at "social_media_backend" repo
+Note: You can find the backend for this frontend at the social_media_backend repository.
 
 #### 🎨 Theming
 
