@@ -17,19 +17,19 @@ A modern, full-featured social media frontend built with **Next.js 14**, **TypeS
 ## 📸 Screenshots
 
 ### 🖥️ Landing Page
-![Landing Page](/screenshots/landing-page.png)
+![Landing Page](public/screenshots/landing-page.png)
 
 ### 🖥️ User Dashboard (Desktop)
-![User Dashboard Desktop](/screenshots/user-dashboard-desktop.png)
+![User Dashboard Desktop](public/screenshots/user-dashboard-desktop.png)
 
 ### 📱 User Dashboard (Mobile)
-![User Dashboard Mobile](/screenshots/user-dashboard-mobile.png)
+![User Dashboard Mobile](public/screenshots/user-dashboard-mobile.png)
 
 ### 🖥️ Admin Dashboard
-![Admin Dashboard](/screenshots/admin-dashboard.png)
+![Admin Dashboard](public/screenshots/admin-dashboard.png)
 
 ### 💬 Chat Interface
-![Chat Interface](/screenshots/chat-interface.png)
+![Chat Interface](public/screenshots/chat-interface.png)
 
 ---
 
@@ -97,7 +97,6 @@ A modern, full-featured social media frontend built with **Next.js 14**, **TypeS
 | **date-fns** | Date formatting |
 
 ---
-
 ## 📁 Project Structure
 
 vibe/
@@ -133,8 +132,6 @@ vibe/
 ├── tailwind.config.js        # Tailwind CSS configuration
 ├── tsconfig.json             # TypeScript configuration
 └── package.json              # Dependencies and scripts
-
-
 ---
 
 ## 🚀 Getting Started
