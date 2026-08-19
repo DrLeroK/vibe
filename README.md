@@ -82,6 +82,7 @@ src="/screenshots/chat-interface.png" alt="chat-interface" width="800" />
 
 ## 📁 Project Structure
 
+
 vibe/
 ├── public/
 │   └── screenshots/          # Screenshots for README
@@ -122,12 +123,13 @@ vibe/
 - Node.js 18.17 or later
 - npm/yarn/pnpm/bun
 - Backend API running (Vibe Backend) --- you will find it in "social_media_backend" repo
+- Backend repo https://github.com/DrLeroK/social_media_backend.git
 
 #### Installation
 
 1. Clone the repository
 
-git clone https://github.com/yourusername/vibe-frontend.git
+git clone https://github.com/DrLeroK/vibe.git
 cd vibe-frontend
 
 2. Install dependencies
